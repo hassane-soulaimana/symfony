@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block body %}
+
+<div style="text-align:center; margin-top:100px;">
+    <h1>Bienvenue sur mon application Symfony</h1>
+
+    <p>
+        Projet réalisé avec Symfony, Docker, Nginx et MySQL.
+    </p>
+
+    <div style="margin-top:30px;">
+        <a href="{{ path('app_user') }}">
+            <button>Espace Utilisateur</button>
+        </a>
+
+        <a href="{{ path('app_admin') }}">
+            <button>Espace Administrateur</button>
+        </a>
+    </div>
+</div>
+
+{% endblock %}

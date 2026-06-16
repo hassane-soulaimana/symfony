@@ -1,0 +1,21 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Espace Utilisateur{% endblock %}
+
+{% block body %}
+<div class="container">
+    <h1>Espace Utilisateur</h1>
+
+    <div class="card">
+        <h2>Bienvenue</h2>
+
+        <p>
+            Vous êtes connecté à l'espace utilisateur.
+        </p>
+
+        <a href="{{ path('app_home') }}" class="btn">
+            Retour à l'accueil
+        </a>
+    </div>
+</div>
+{% endblock %}

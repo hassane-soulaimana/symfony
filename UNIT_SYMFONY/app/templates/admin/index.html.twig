@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Administration{% endblock %}
+
+{% block body %}
+<div class="container">
+    <h1>Espace Administrateur</h1>
+
+    <div class="card">
+        <h2>Tableau de bord</h2>
+
+        <p>
+            Bienvenue dans l'espace administrateur de l'application Symfony.
+        </p>
+
+        <p>
+            Cette page permet de gérer les fonctionnalités de l'application.
+        </p>
+
+        <a href="{{ path('app_home') }}" class="btn">
+            Retour à l'accueil
+        </a>
+    </div>
+</div>
+{% endblock %}

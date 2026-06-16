@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Symfony{% endblock %}</title>
+
+    <style>
+        /* tout le CSS */
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="{{ path('app_home') }}">Accueil</a>
+    <a href="{{ path('app_user') }}">Utilisateur</a>
+    <a href="{{ path('app_admin') }}">Administrateur</a>
+</nav>
+
+<hr>
+
+{% block body %}{% endblock %}
+
+</body>
+</html>
