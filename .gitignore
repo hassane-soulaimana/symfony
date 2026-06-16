@@ -1,0 +1,8 @@
+# Secrets Symfony
+app/.env
+app/.env.dev
+app/.env.test
+
+# Fichiers système Windows/Mac
+Thumbs.db
+.DS_Store
